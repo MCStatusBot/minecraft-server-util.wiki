@@ -71,7 +71,7 @@ util.status('play.hypixel.net', 25565, options)
 This method allows pinging of all Java Edition Minecraft servers. The response is consistent through all versions except for 1.3.2 and any previous version, in which the version property will be null. This method is encouraged over any other legacy status method and the other methods will be removed in the next major release. **Please note** that this method does not support returning a favicon since this is a legacy protocol.
 
 ```js
-const util = require('minecraft-server-util');
+const util = require('mcstatus-util');
 
 const options = {
     timeout: 1000 * 5, // timeout in milliseconds
